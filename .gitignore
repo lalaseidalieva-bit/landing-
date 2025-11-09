@@ -1,0 +1,6 @@
+# каталоги/файлы, которые НЕ добавляем в Git
+tmp/
+*_old
+*_backup
+**/Thumbs.db
+**/.DS_Store
